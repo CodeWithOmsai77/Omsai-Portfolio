@@ -39,6 +39,14 @@ const PROJECTS = [
     url: `${GITHUB}/RTL-to-GDSII-Projects`,
   },
   {
+    t: "50 RTL Design Challenges",
+    art: "wave",
+    problem: "Work through 50 progressive digital hardware specifications, from combinational circuits to FIFOs and interfaces.",
+    tools: "Verilog-2001, Icarus Verilog, Verilator, GTKWave, Linux / WSL2",
+    learned: "Ongoing: translating specifications into RTL, building self-checking testbenches, and verifying corner cases.",
+    url: `${GITHUB}/50-RTL-Design-Challenges`,
+  },
+  {
     t: "Verilog-Fundamentals",
     art: "wave",
     problem: "Build the digital logic blocks every chip is made of: gates, FSMs and RTL modules.",
