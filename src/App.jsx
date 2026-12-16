@@ -102,14 +102,52 @@ const PILLARS = [
   ["Verify", "I write a testbench, simulate, read the waveform, fix the bug and run it again."],
 ];
 
-// Status is my honest read of where each skill stands; edit freely.
+// "Using" means hands-on practice, not professional mastery.
 const SKILLS = [
-  ["RTL and digital design", [["Verilog", "now"], ["Combinational and sequential logic", "now"], ["FSM design", "now"], ["SystemVerilog", "learning"], ["Clock domain crossing", "next"]]],
-  ["Verification", [["Testbenches", "now"], ["Icarus Verilog and GTKWave", "now"], ["Assertions and UVM", "learning"], ["Coverage", "next"]]],
-  ["Synthesis and physical design", [["Static timing analysis", "learning"], ["Logic synthesis", "next"], ["Floorplan, place and route", "next"], ["DRC and LVS checks", "next"]]],
-  ["Computer architecture", [["CPU datapath and ALU", "learning"], ["RISC-V", "learning"], ["Memory and registers", "learning"]]],
-  ["Programming and scripting", [["C and C++", "now"], ["Python", "now"], ["Java", "now"], ["Bash", "now"], ["Tcl", "next"]]],
-  ["Tools and AI", [["Linux on WSL", "now"], ["Git and GitHub", "now"], ["Machine learning basics", "learning"], ["AI hardware and edge AI", "next"]]],
+  ["RTL and digital design", [
+    ["Verilog RTL", "now"],
+    ["Combinational and sequential logic", "now"],
+    ["FSMs and sequence detectors", "now"],
+    ["Parameterized and hierarchical RTL", "now"],
+    ["SystemVerilog", "learning"],
+    ["Clock domain crossing", "next"],
+  ]],
+  ["Verification", [
+    ["Self-checking testbenches", "now"],
+    ["Icarus Verilog and GTKWave", "now"],
+    ["Verilator and waveform debugging", "now"],
+    ["Cocotb", "learning"],
+    ["SystemVerilog assertions", "next"],
+    ["Functional coverage and UVM", "next"],
+  ]],
+  ["Synthesis and physical design", [
+    ["Yosys logic synthesis", "now"],
+    ["OpenROAD implementation flow", "learning"],
+    ["Static timing analysis", "learning"],
+    ["Floorplanning, placement and routing", "learning"],
+    ["DRC, LVS and sign-off", "next"],
+  ]],
+  ["Computer architecture", [
+    ["ALU and datapath building blocks", "now"],
+    ["Registers and shift registers", "now"],
+    ["Memory interfaces and FIFOs", "learning"],
+    ["RISC-V architecture", "learning"],
+  ]],
+  ["Programming and scripting", [
+    ["C and C++", "now"],
+    ["Python fundamentals", "learning"],
+    ["Java", "now"],
+    ["Bash and Linux CLI", "now"],
+    ["GNU Make automation", "now"],
+    ["Tcl", "next"],
+  ]],
+  ["Tools and AI", [
+    ["Linux on WSL2", "now"],
+    ["Git and GitHub", "now"],
+    ["Yosys and OpenROAD", "now"],
+    ["Machine learning basics", "learning"],
+    ["AI hardware and edge AI", "next"],
+  ]],
 ];
 const STATUS = { now: "Using", learning: "Learning", next: "Up next" };
 
@@ -1568,8 +1606,9 @@ function App() {
           <span className="panel-bg" aria-hidden="true" />
           <h2><Words text="Always in the making." /></h2>
           <p className="lede">
-            Right now I'm finishing the foundation (Verilog, C/C++, Linux, Git) and starting
-            SystemVerilog and RISC-V. Each skill below is marked with where it honestly stands.
+            I'm building RTL blocks and self-checking testbenches while exploring the ASIC
+            implementation flow with Yosys and OpenROAD. The labels reflect hands-on
+            practice, active learning and topics I plan to study next.
           </p>
           <div className="skillgrid">
             {SKILLS.map(([group, items]) => (
