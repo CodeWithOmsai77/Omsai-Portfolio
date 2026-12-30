@@ -70,6 +70,14 @@ const PROJECTS = [
     learned: "Pointers, memory and the core data structures.",
     url: `${GITHUB}/C-Programming-and-DSA`,
   },
+  {
+    t: "PCB-Vision-Inspector",
+    art: "nodes",
+    problem: "Inspect PCB images and visualize candidate defects using a trained YOLO11n detector.",
+    tools: "Python, PyTorch, YOLO11n, FastAPI",
+    learned: "Model evaluation, annotated inference, and the limits of local versus hosted deployment.",
+    url: `${GITHUB}/PCB-Vision-Inspector`,
+  },
 ];
 
 // [title, description, optional illustration]
