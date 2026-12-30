@@ -26,11 +26,13 @@ The design uses an editorial, creative-studio-inspired visual style, with bold t
 ## ✦ Highlights
 
 - **About & introduction** — a quick overview of my interests and direction
-- **Project showcase** — selected projects with links to explore the work
+- **Project showcase** — selected RTL-to-GDSII, Verilog, [50 RTL Design Challenges](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges), and [PCB Vision Inspector](https://github.com/CodeWithOmsai77/PCB-Vision-Inspector) work, with links to their source repositories
 - **Skills** — technologies and areas I'm learning and practising
 - **Motion details** — scroll-based reveal animations powered by GSAP
 - **Contact links** — ways to connect through my professional profiles
 - **Responsive layout** — designed to adapt to different screen sizes
+
+The RTL challenge repository includes a [browser-based waveform viewer](https://codewithomsai77.github.io/50-RTL-Design-Challenges/waveform-viewer/). The PCB inspection frontend is [publicly accessible](https://codewithomsai77.github.io/PCB-Vision-Inspector/), but its AI inference requires a running backend.
 
 ## ✦ Built With
 
